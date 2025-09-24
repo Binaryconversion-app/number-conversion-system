@@ -1,0 +1,69 @@
+  <!DOCTYPE html>
+  <html lang="en">
+    <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Number Converter</title>
+      <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+      <link rel="stylesheet" href="css/style.css">
+    </head>
+
+    <body>
+          <div class="card">  
+              <div class="card-header">     
+              <label class="theme-toggle" title="Toggle color theme">
+                <input id="themeToggle" type="checkbox" aria-label="Toggle dark mode">
+                <span class="toggle-track" aria-hidden="true"></span>
+              </label>
+              <div class="title">
+                  <i class="fa-solid fa-calculator"></i>
+                  <h1>Number System Converter</h1>
+                  <p>Convert numbers between Binary, Octal, Decimal and Hexadecimal in seconds.</p>
+              </div>
+              </div> 
+        <div class="button-row">
+          <label for="inputValue">Input value</label>
+          <input id="inputValue" type="text" placeholder="e.g. 255 or FF or 1010" autocomplete="off"/>
+          <label for="inputBase">Input base</label>
+          <select id="inputBase">
+            <option value="2">Base 2 (binary)</option>
+            <option value="8">Base 8 (octal)</option>
+            <option value="10" selected>Base 10 (decimal)</option>
+            <option value="16">Base 16 (hexadecimal)</option>
+          </select>
+        <div class="row">
+          <button id="convertBtn"> <i class="fa-solid fa-calculator"></i> Convert</button>
+          <button id="clearBtn" class="btn-ghost">  <i class="fa-solid fa-eraser"></i> Clear</button>
+          <button id="copyBtn" class="btn-ghost"> <i class="fa-solid fa-copy"></i> Copy All</button>
+        </div>
+
+        <div id="error" class="error" aria-live="polite"></div>
+
+        <div class="results" id="resultsArea" aria-live="polite"></div>
+
+        <div id="historyForm">
+          <div class="small">History (click item to re-open)</div>
+          <div id="history" class="history-list"></div>
+          <div class="history-buttons">
+            <button id="clearHistoryBtn" class="btn-ghost">
+              <i class="fa-solid fa-trash"></i> Clear History
+            </button>
+            <button id="restoreHistoryBtn" class="btn-ghost">
+              <i class="fa-solid fa-rotate-left"></i> Restore
+            </button>
+          </div>
+        </div>
+      <footer class="app-footer">
+        <p>How it works: Enter a number, select its base, and click convert. 
+        The system instantly shows you the equivalent values in other bases. 
+        Your last 50 conversions are saved in history for quick access.</p>
+        <p>&copy; 2025 Number Converter System | Designed for instant conversions</p>
+      </footer>
+      </div>
+
+      <script src="js/script.js"></script>
+    </body>
+  </html>
